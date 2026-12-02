@@ -2,9 +2,13 @@
 
 Application Windows pour rouler sur home trainer, suivre ses entraînements et regarder ses contenus avec les données de séance visibles.
 
+## Bien démarrer
+
+**[Lire la notice utilisateur complète](GUIDE_UTILISATEUR.md)** : installation, choix du matériel, boutons Click V2 et Ride, séances, compteurs, entraînements et synchronisation.
+
 ## Télécharger
 
-Les installateurs seront disponibles dans [Releases](https://github.com/DAxWatts/DAxRide/releases). Tant qu’aucune version n’est publiée, aucun téléchargement n’apparaît.
+Télécharger la version courante dans [Releases](https://github.com/DAxWatts/DAxRide/releases/latest). Choisir le fichier `DAxRIDE-Setup-x.y.z.zip` dans Assets.
 
 1. Télécharger l’archive `DAxRIDE-Setup-x.y.z.zip` de la version souhaitée.
 2. Installer au préalable **.NET 10 Desktop Runtime** et **Microsoft Edge WebView2 Runtime** s’ils sont absents du PC.
