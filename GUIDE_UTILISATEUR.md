@@ -102,7 +102,7 @@ Pour mettre en pause avec le Click, sélectionner le bouton **Pause** de l’app
 
 1. Choisir le profil, vérifier le matériel et les connexions.
 2. Choisir éventuellement un entraînement ou un parcours **avant** de démarrer.
-3. Dans **Rouler**, cliquer sur **Démarrer**. La connexion seule ne démarre pas la séance.
+3. Dans **Rouler** ou **Média**, cliquer sur **Démarrer** (également disponible dans le bandeau cinéma). La connexion seule ne démarre pas la séance.
 4. Utiliser **Pause** et **Reprendre** si nécessaire. Le temps actif et la distance n’augmentent pas pendant la pause.
 5. À la fin, cliquer sur **Stop**, puis choisir **Enregistrer** ou **Ignorer**. Stop ne vaut pas enregistrement définitif.
 6. Retrouver la sortie dans **Historique** après enregistrement.
@@ -169,3 +169,23 @@ Dans **Mises à jour**, vérifier la version disponible puis télécharger l’i
 | Impossible d’envoyer une séance | Séance enregistrée avec mesures, connexion de la plateforme configurée dans le profil concerné, Internet disponible. Lire le message affiché avant de réessayer. |
 
 Pour signaler un problème, ouvrir une [Issue](https://github.com/DAxWatts/DAxRide/issues) avec la version de DAx RIDE, Windows, les modèles/firmwares du matériel, les étapes et le message exact. Masquer les identifiants personnels et ne pas publier de mots de passe, clés API ou jetons.
+
+## Nouveautés de la version 1.2.4 : entraînements et test FTP
+
+La page **Entraînements** propose deux catégories :
+
+- **Entraînements génériques** : séances intégrées à DAx RIDE, dont le test FTP Ramp, utilisables sans Intervals.icu.
+- **Entraînements personnels** : vos séances Intervals.icu. Les séances vélo du jour sont récupérées à chaque ouverture de cette page si le compte du profil est configuré. Vous pouvez choisir une autre période puis actualiser. En cas de problème réseau, les séances du jour déjà présentes en cache restent accessibles.
+
+### Test FTP Ramp sans ERG
+
+1. Choisir **Entraînements génériques → Choisir le test FTP Ramp**, puis démarrer la séance.
+2. Effectuer 5 minutes d’échauffement libre.
+3. Suivre les paliers de 60 secondes : 100 W, 120 W, 140 W, etc. Ajuster soi-même pente et rapports, avec une cadence régulière, sans sprint. La résistance ne suit pas automatiquement la cible : aucun mode ERG n’est activé.
+4. Cliquer sur **Stop** dès que la cible ne peut plus être tenue, puis enregistrer ou ignorer la séance.
+5. Lire la FTP estimée : **75 % de la meilleure minute glissante entièrement mesurée pendant les paliers**, calculée sur les watts bruts. Une pause invalide le test ; une interruption ne donne pas de résultat validé. L’estimation suppose que les cibles ont été suivies jusqu’à épuisement.
+6. Reporter la valeur souhaitée dans le profil : elle n’est jamais remplacée automatiquement.
+
+Le test ne se combine pas avec un parcours à pente automatique : choisir le test retire le parcours sélectionné, et choisir un parcours retire le test.
+
+Le démarrage depuis **Média** conserve la vidéo et la sélection de séance/parcours. Le bandeau cinéma comporte aussi les boutons **Démarrer** et **Stop**.
