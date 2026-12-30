@@ -189,3 +189,11 @@ La page **Entraînements** propose deux catégories :
 Le test ne se combine pas avec un parcours à pente automatique : choisir le test retire le parcours sélectionné, et choisir un parcours retire le test.
 
 Le démarrage depuis **Média** conserve la vidéo et la sélection de séance/parcours. Le bandeau cinéma comporte aussi les boutons **Démarrer** et **Stop**.
+
+## Nouveautés de la version 1.2.5 : médias et Strava
+
+**HBO Max** et **CANAL+** sont accessibles depuis Média, avec le mode cinéma et son bandeau de compteurs. Connectez-vous directement sur le site officiel avec votre abonnement. La lecture des contenus protégés dépend de leur compatibilité avec le lecteur intégré. Les compteurs détachés restent disponibles pour accompagner un navigateur externe.
+
+Strava renouvelle désormais l’autorisation après un refus HTTP 401 et effectue une seule nouvelle tentative. Un envoi interrompu ou ambigu n’est jamais renvoyé automatiquement. Les messages distinguent les autorisations expirées (401), les accès refusés (403) et les quotas temporaires (429). Si nécessaire, reconnectez votre compte depuis Profil.
+
+Le changement d’adresse API annoncé par Strava pour le 4 janvier 2027 est préparé dans cette version. Avant cette date, DAx RIDE conserve l’adresse actuelle.
